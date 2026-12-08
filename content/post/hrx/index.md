@@ -7,7 +7,7 @@ toc: false
 image: cover.png
 tags: 
     - AI
-	- NVIDIA
+    - NVIDIA
 categories:
     - fun
 ---
