@@ -12,11 +12,11 @@ categories:
     - fun
 ---
 
-## ⚡️黄仁勋 世界巡演⚡️【AI MV大赛】-B站 王与也行
+## ⚡️黄仁勋 世界巡演⚡️【AI MV大赛】 by B站 王与也行
 
 {{< video src="./世界巡演.mp4" >}}
 
-## 这条视频由英伟达显卡友情赞助-X EnoTZ(@EnoTZ2009)
+## 这条视频由英伟达显卡友情赞助 by X EnoTZ (@EnoTZ2009)
 
 {{< video src="./X.mp4" >}}
 
